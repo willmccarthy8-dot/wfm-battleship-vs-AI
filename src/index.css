@@ -1,0 +1,92 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --bg: #f6f7fb;
+  --text: #1f2a37;
+  --muted: rgba(31, 42, 55, 0.72);
+
+  --panel-bg: rgba(255, 255, 255, 0.75);
+  --panel-bg-strong: rgba(255, 255, 255, 0.92);
+  --border: rgba(17, 24, 39, 0.14);
+  --shadow: rgba(17, 24, 39, 0.08);
+
+  --btn-bg: rgba(255, 255, 255, 0.9);
+  --btn-border: rgba(17, 24, 39, 0.18);
+  --btn-hover-border: rgba(100, 108, 255, 0.7);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0f172a;
+  --text: rgba(255, 255, 255, 0.87);
+  --muted: rgba(255, 255, 255, 0.72);
+
+  --panel-bg: rgba(255, 255, 255, 0.05);
+  --panel-bg-strong: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.14);
+  --shadow: rgba(0, 0, 0, 0.32);
+
+  --btn-bg: rgba(255, 255, 255, 0.06);
+  --btn-border: rgba(255, 255, 255, 0.18);
+  --btn-hover-border: rgba(140, 170, 255, 0.75);
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text);
+  background: radial-gradient(1200px 500px at 20% -10%, rgba(100, 108, 255, 0.18), transparent 55%),
+    radial-gradient(900px 420px at 90% 10%, rgba(255, 136, 0, 0.12), transparent 55%),
+    var(--bg);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid var(--btn-border);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--btn-bg);
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: var(--btn-hover-border);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+a:hover {
+  color: #535bf2;
+}
